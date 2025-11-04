@@ -1,11 +1,12 @@
 import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
+import { StockAddReactive } from "../../components/stockAddReactive/stockAddReactive";
 import { StockAdd } from "../../components/stockAdd/stockAdd";
 import { StockList } from "../../components/stockList/stockList";
 import { StockService } from '../../services/stockService';
 
 @Component({
   selector: 'app-stock',
-  imports: [StockAdd, StockList],
+  imports: [StockAddReactive, StockAdd, StockList],
   templateUrl: './stock.html',
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
